@@ -28,3 +28,14 @@ When referencing information, identify the original publisher, data date, geogra
 Dieses Repository dient der Projektinformation. Es enthält keine produktiven Systemdateien und erteilt keine pauschale Lizenz für externe Datensätze.
 
 This repository provides project information. It contains no production system files and does not grant a blanket licence for third-party datasets.
+
+## Methodenbericht / Methodology report
+
+Samy ben Chedli Jendoubi (2026). *NURANO: Data Provenance, Geospatial Integration and Transparent Knowledge Architecture*. Version 1.0, 13 December 2026. Zenodo.
+
+- DOI: [10.5281/zenodo.25151410](https://doi.org/10.5281/zenodo.25151410)
+- ORCID: [0009-0004-5263-3210](https://orcid.org/0009-0004-5263-3210)
+- [DataCite metadata](https://api.datacite.org/dois/10.5281/zenodo.25151410)
+- Lizenz des Berichts / Report licence: CC BY 4.0.
+
+Technischer Eigenbericht, nicht extern begutachtet. Die Lizenz gilt für den Bericht, nicht pauschal für Fremddaten oder Software. / Author-published technical report, not peer-reviewed. The licence applies to the report, not automatically to third-party data or software.
